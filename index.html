@@ -214,6 +214,65 @@ body.sheet-open .bottombar{transform:translateY(150%);opacity:0;pointer-events:n
 .ordersempty h4{font-size:18px;margin-bottom:6px}.ordersempty p{color:var(--muted);font-size:14px;max-width:420px;margin:0 auto 16px}
 .add.consultar{background:transparent;border:1px solid var(--gold);color:var(--gold2)}
 @media(max-width:560px){.shortcuts{grid-template-columns:1fr 1fr 1fr;gap:8px}.shortcuts a,.shortcuts button{font-size:12.5px;padding:8px 4px}}
+
+/* refino-2712 — início delicado (aditivo, nada removido) */
+body{background:radial-gradient(760px 420px at 88% -120px,rgba(255,122,26,.16),transparent 62%),radial-gradient(620px 380px at -12% 30%,rgba(255,196,0,.05),transparent 60%),var(--bg)}
+.marquee{background:transparent;color:rgba(255,210,63,.72);font-size:10px;font-weight:700;letter-spacing:.16em;padding:7px 0;border-bottom:1px solid rgba(255,196,0,.1)}
+header{background:rgba(16,11,6,.84);border-bottom:1px solid rgba(255,196,0,.1)}
+.hwrap{gap:9px;padding:10px 16px}
+.logo{width:42px;height:42px;border-width:1.5px}
+.brand b{font-size:17px;white-space:nowrap;letter-spacing:.01em}
+.brand small{font-size:11px;white-space:nowrap}
+.seal{background:transparent;border:1px solid rgba(255,196,0,.55);color:var(--gold2);font-size:9.5px;letter-spacing:.14em;padding:3px 8px}
+.iconbtn{border-radius:50%;border-color:rgba(255,246,232,.14);background:transparent}
+.dotsmenu{background:#221708;border-color:rgba(255,196,0,.16);border-radius:20px}
+.wrap{padding:0 18px 140px}
+.hero{margin:16px 0 0;border:0;border-radius:30px;box-shadow:0 26px 60px rgba(0,0,0,.42)}
+.hero img{height:clamp(360px,68vw,420px)}
+.hero .veil{background:linear-gradient(180deg,rgba(16,11,6,.06) 0%,transparent 26%,rgba(16,11,6,.52) 58%,rgba(16,11,6,.97) 100%)}
+.hero .txt{left:22px;right:22px;bottom:22px}
+.hero .kicker{font-size:10px;font-weight:700;letter-spacing:.22em;color:rgba(255,210,63,.92)}
+.hero h1{font-weight:700;font-size:clamp(27px,7vw,44px);line-height:1.1;letter-spacing:-.015em;margin:8px 0}
+.hero p{color:rgba(255,246,232,.84);font-size:14px;line-height:1.6}
+.herobtns{gap:10px;margin-top:18px}
+.cta-main{min-height:52px;padding:0 26px;border-radius:99px;font-size:15.5px;box-shadow:0 10px 26px rgba(255,196,0,.22)}
+.cta-ghost{min-height:52px;padding:0 20px;border-radius:99px;background:rgba(16,11,6,.38);border-color:rgba(255,246,232,.3);font-size:14.5px}
+.microcopy{margin-top:12px;color:rgba(255,246,232,.62);font-size:12px;font-weight:600}
+.infostrip{margin:24px 0 0;background:none;border:0;border-radius:0;box-shadow:none;gap:18px 0}
+.infocell{padding:2px 14px 2px 0}
+.infocell:nth-child(odd){border-right:1px solid rgba(255,196,0,.1)}
+.infocell:nth-child(even){padding-left:14px}
+.infocell:nth-child(-n+2){border-bottom:0}
+.infocell .lab{font-size:9.5px;letter-spacing:.16em;color:rgba(216,195,165,.78)}
+.infocell .val{font-size:14.5px;font-weight:700;margin-top:2px}
+.infocell .val small{font-size:11.5px;font-weight:500;margin-top:1px}
+.shortcuts{margin:22px 0 0;gap:4px;padding:6px 0;border-top:1px solid rgba(255,196,0,.1);border-bottom:1px solid rgba(255,196,0,.1)}
+.shortcuts a,.shortcuts button{min-height:44px;padding:8px 2px;border:0;border-radius:99px;background:none;font-size:13px;font-weight:600;color:rgba(255,246,232,.88);white-space:nowrap}
+.shortcuts svg{width:16px;height:16px;color:var(--gold2);opacity:.9}
+.demoask{margin:26px 0 0;background:none;border:0;border-radius:0;box-shadow:none;padding:0 2px}
+.demoask h2{font-size:19px;font-weight:700;letter-spacing:-.01em}
+.demoask p{font-size:13.5px;line-height:1.6;margin:6px 0 14px}
+.demoqs{gap:8px}
+.demoqs button{min-height:44px;border-color:rgba(255,196,0,.35);background:rgba(255,196,0,.05);color:var(--cream);font-weight:600;font-size:13.5px;padding:9px 16px}
+.search{margin:24px 0 4px;background:rgba(255,246,232,.04);border-color:rgba(255,246,232,.12);border-radius:99px;padding:0 18px}
+.search input{padding:14px 0}
+.chips{gap:8px;padding:12px 2px 4px}
+.chip{min-height:42px;border-color:rgba(255,246,232,.14);background:transparent;font-weight:600;padding:9px 16px}
+h2.sec{font-size:23px;letter-spacing:-.01em;margin:32px 0 4px}
+.bigcard{border-radius:26px;border-color:rgba(255,196,0,.12)}
+.item{border-radius:24px;border-color:rgba(255,196,0,.1);background:rgba(33,23,9,.55)}
+.item img,.item .noimg{border-radius:18px}
+.add{border-radius:99px;padding:10px 18px}
+.info{background:transparent;border-color:rgba(255,196,0,.14);border-radius:28px;padding:24px}
+.bottombar{background:rgba(29,19,8,.94);border-color:rgba(255,196,0,.16);border-radius:26px}
+.sheet{background:rgba(8,5,2,.7)}
+.panel,.chatpanel{background:#1d1308}
+.steps{background:#1d1308}
+.step i{background:#2a1c0b}
+.toast{background:#2a1c0b}
+.field select option{color:#1d1308}
+@media(max-width:640px){.hero img{height:400px}}
+@media(max-width:560px){.shortcuts a,.shortcuts button{font-size:12.5px;padding:8px 0}}
 </style></head><body>
 <a class="skip" href="#cardapio">Pular pro cardápio</a>
 <div class="marquee"><span>Xis &nbsp;•&nbsp; Hambúrguer &nbsp;•&nbsp; Dog &nbsp;•&nbsp; Bebidas &nbsp;•&nbsp; Unidade Alvorada/RS &nbsp;•&nbsp; Sem pedido mínimo &nbsp;•&nbsp; Xis &nbsp;•&nbsp; Hambúrguer &nbsp;•&nbsp; Dog &nbsp;•&nbsp; Bebidas &nbsp;•&nbsp; Unidade Alvorada/RS &nbsp;•&nbsp; Sem pedido mínimo &nbsp;•&nbsp;</span></div>
